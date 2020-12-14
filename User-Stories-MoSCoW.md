@@ -5,11 +5,11 @@
 |As a student I want to be able to attend quiz|M|-|
 |As a teacher I want to be able to grade and give a feedback for each student|M|-|
 |As a teacher I want to be able to see results of quiz for each student|M|-|
-|As a teacher I want to be able to start quiz|M|-|
+|As a teacher I want to be able to start quiz|M|in progress|
 |As a teacher I want to be able to see the list of created quizzes and corresponding questions|M|done|
 |As a teacher I want to be able to set up the quiz timer|M|-|
 |As a teacher I want to be able to edit quiz|M|-|
-|As a teacher I want to be able to create new quiz|M|in progres|
+|As a teacher I want to be able to create new quiz|M|in progress|
 |As a student I want to be able to answer questions|	M|-|
 |As a student I want to be able to see the status of my grade(not graded/grade)|	M|-|
 |As a teacher I want to be able to schedule the quiz so that it starts on time without additional actions|S|-|
