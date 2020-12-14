@@ -1,6 +1,17 @@
 Welcome to the map-projects-team-6 wiki!
 
 
+# API
+
+/showQuizzes - show all quizzes and questions lists
+
+/showQuiz - show interface of quiz
+
+/showUsers - show all users list
+
+/ - interface with buttons
+
+
 # Database creation
 
 postgres=# CREATE DATABASE testdb;
