@@ -2,9 +2,9 @@
 | US |   MoSCoW| Status|
 | -------- | --- |--|
 | As a student I want to be able to see feedback          | M| -|
-|As a student I want to be able to attend quiz|M|-|
+|As a student I want to be able to attend quiz|M|in progress|
 |As a teacher I want to be able to grade and give a feedback for each student|M|-|
-|As a teacher I want to be able to see results of quiz for each student|M|-|
+|As a teacher I want to be able to see results of quiz for each student|M|in progress|
 |As a teacher I want to be able to start quiz|M|in progress|
 |As a teacher I want to be able to see the list of created quizzes and corresponding questions|M|done|
 |As a teacher I want to be able to set up the quiz timer|M|-|
