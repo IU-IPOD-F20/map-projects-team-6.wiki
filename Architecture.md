@@ -1,3 +1,3 @@
-[General interaction scheme](https://drive.google.com/file/d/14R-FeQDQINMNxA7FlYAH00ggMjY7rekQ/view?usp=sharing)
+![General interaction scheme](https://github.com/IU-IPOD-F20/map-projects-team-6/blob/main/illustrations/Untitled%20Diagram%20(1).png)
 
-[DB uml](https://drive.google.com/file/d/1Hkadwb6t-Dl7NsApZ1eaGCmk8qEUc_af/view?usp=sharing)
+![DB uml](https://github.com/IU-IPOD-F20/map-projects-team-6/blob/main/illustrations/quizzes.png)
